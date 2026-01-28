@@ -1,0 +1,11 @@
+{
+  "newLinkFormat": "absolute",
+  "alwaysUpdateLinks": true,
+  "useMarkdownLinks": false,
+  "spellcheck": false,
+  "spellcheckDictionary": [
+    "протобіологічний",
+    "Геліопол",
+    "іхору"
+  ]
+}

@@ -1,0 +1,317 @@
+{
+  "main": {
+    "id": "7d4528d5918110c1",
+    "type": "split",
+    "children": [
+      {
+        "id": "ec93bae7a3f3ea7e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a13345483be25187",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Аріотмар.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Аріотмар"
+            }
+          },
+          {
+            "id": "733803e67fef1b31",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Ельфи.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Ельфи"
+            }
+          },
+          {
+            "id": "42cadf6c3a55ec80",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Лісові ельфи.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Лісові ельфи"
+            }
+          },
+          {
+            "id": "363caf22da0cc877",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Ельфи.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Ельфи"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "5064d18c95094bd2",
+    "type": "split",
+    "children": [
+      {
+        "id": "80a5e442db6a742c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "58aa337577c36749",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Файловий менеджер"
+            }
+          },
+          {
+            "id": "5b16330d6521e115",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Пошук"
+            }
+          },
+          {
+            "id": "dc0a17cfebf4807c",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Закладки"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "d236ed0d13de4f2e",
+    "type": "split",
+    "children": [
+      {
+        "id": "adc3123c1dee844c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cedb89aaed6dc6c7",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Аріотмар.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Зворотні посилання для Аріотмар"
+            }
+          },
+          {
+            "id": "9d39c8f8d862d240",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Аріотмар.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Вихідні посилання з Аріотмар"
+            }
+          },
+          {
+            "id": "2a0bfac8f817cf88",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Мітки"
+            }
+          },
+          {
+            "id": "193e6f83b17a441a",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Всі властивості"
+            }
+          },
+          {
+            "id": "7b2dcb3bd13b8f75",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Геліпол.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Вміст Геліпол"
+            }
+          },
+          {
+            "id": "9a69d84e2b2792e2",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 294.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Відкрити провідник файлів": false,
+      "graph:Граф": false,
+      "canvas:Створити нове полотно": false,
+      "daily-notes:Сьогоднішня нотатка": false,
+      "templates:Вставити шаблон": false,
+      "command-palette:Відкрити меню команд": false,
+      "bases:Create new base": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "363caf22da0cc877",
+  "lastOpenFiles": [
+    "Степові ельфи.md",
+    "Ельфи.md",
+    "Лісові ельфи.md",
+    "Аріотмар.md",
+    "Агронд.md",
+    "Канаджаман.md",
+    "Кахатан.md",
+    "Панамгуна.md",
+    "Скетчі/Аріотмар_континенти.png",
+    "Скетчі/Аріотмар_континенти_temp.png",
+    "Скетчі/Аріотмар1.png",
+    "Астероїд \"Хінедо\".md",
+    "Геліпол.md",
+    "аріотмар.png",
+    "аріотмар 1.png",
+    "аріотмар 2.png",
+    "Скетчі",
+    "Густина матерії.md",
+    "Іхор.md",
+    "Зародження життя.md",
+    "Есенція.md",
+    "Великий Катаклізм.md",
+    "Метеорит \"Санва\".md",
+    "Магія.md",
+    "Без назви.canvas",
+    "templates/Без назви.md",
+    "templates/Без назви.base",
+    "templates",
+    "Таємничим чином зародилось життя.md",
+    "[[Геліпол]].md",
+    "таємничим чином зародилось життя.md",
+    "().md",
+    "Без назви.base",
+    "Вітаємо.md"
+  ]
+}
